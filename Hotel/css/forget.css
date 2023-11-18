@@ -1,0 +1,28 @@
+.pass {
+     position:absolute;
+     top:50%;
+     left:50%;
+     transform:translate(-50%,-50%);
+     border:1px solid rgb(80, 80, 85);
+     padding:50px;
+     border-radius:10px;
+}
+.nav {
+     background:linear-gradient(90deg,rgb(107, 139, 180),rgb(72, 95, 212));
+
+
+}
+.navlet {
+     color:whitesmoke;
+     font-size: 18px;
+     padding:10px;
+
+}
+.db {
+     width:100%;
+}
+.signform {
+     padding:70px;
+     margin-top:20px;
+}
+

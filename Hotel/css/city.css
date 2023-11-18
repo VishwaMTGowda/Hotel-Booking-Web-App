@@ -1,0 +1,39 @@
+.containet {
+     display:flex;
+   
+}
+.nav {
+     background:linear-gradient(90deg,rgb(129, 162, 205),rgb(72, 95, 212));
+
+
+}
+.navlet {
+     color:whitesmoke;
+     font-size: 18px;
+     padding:10px;
+
+}
+
+
+.card1 {
+     width:80%;
+     height:25%;
+   margin: auto;
+
+}
+
+.itm {
+     position: absolute;
+     top: 20%;
+     left: 50%;
+}
+.feature {
+     font-size:15px;
+     padding:1px;
+}
+body{
+     background: linear-gradient(45deg,rgb(250, 250, 250),rgb(233, 230, 230));
+}
+.signout {
+     text-align: right;
+}

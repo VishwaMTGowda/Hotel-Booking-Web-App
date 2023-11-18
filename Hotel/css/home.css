@@ -1,0 +1,47 @@
+.containet {
+     display:flex;
+   
+}
+.nav {
+     background:linear-gradient(90deg,rgb(129, 162, 205),rgb(72, 95, 212));
+
+
+}
+.navlet {
+     color:whitesmoke;
+     font-size: 18px;
+     padding:10px;
+
+}
+
+.cont {
+     position:fixed;
+     top:66%;
+     width:100%;
+}
+.cityname {
+     font-size: 20px;
+     color:linear-gradient(90deg,rgb(206, 191, 191),black);
+}
+/* .card {
+     width: 200px; /* Set the width of the div */
+     /* height: 200px; /* Set the height of the div */
+     /* overflow: hidden; Hide the overflow content */
+     /* position: relative; Create a new stacking context */ 
+   /* } * */
+   
+   /* .cityname:hover {
+     transform: scale(1.1); /* Apply the zoom effect on hover */
+     /* z-index: 1; /* Ensure the zoomed div appears above other elements */
+   /* }
+    /* */ 
+    .navlet {
+     list-style-type: style type none; ;
+     color:whitesmoke;
+     font-size: 18px;
+     padding:10px;
+
+}
+.icon {
+     margin: 10px;
+}

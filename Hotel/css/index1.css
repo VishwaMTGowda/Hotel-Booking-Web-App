@@ -1,0 +1,41 @@
+.nav {
+     background:linear-gradient(90deg,rgb(129, 162, 205),rgb(72, 95, 212));
+
+
+}
+.navlet {
+     color:whitesmoke;
+     font-size: 18px;
+     padding:10px;
+
+}
+.login {
+     position:absolute;
+     top:65%;
+     left:50%;
+     transform: translate(-50%,-50%);
+     border-style: solid;
+     padding:40px;
+     border-radius: 15px;
+    width:470px;
+}
+  
+.formid { 
+     width:100%;
+     color:aliceblue;
+     border-radius: 20px;
+}
+.main {
+     padding:10px;
+}
+.lang {
+     color:aliceblue;
+     padding:35px;
+}
+.sian {
+     color:white;
+     font-size:x-large;
+}
+.let {
+     color:rgb(239, 14, 14);
+}
